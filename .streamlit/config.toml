@@ -1,0 +1,20 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+[theme]
+primaryColor = "#176b51"
+backgroundColor = "#eaf3ec"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#203e33"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[server]
+maxUploadSize = 5
+maxMessageSize = 8
+enableXsrfProtection = true
+enableCORS = true
+
+[browser]
+gatherUsageStats = false
